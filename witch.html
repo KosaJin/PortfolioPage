@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Witch — action set — Eren Can Sokmez</title>
+<title>Ystra action set — Eren Can Sokmez</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -30,20 +30,47 @@
 
   <div class="page-head">
     <p class="label">Gameplay set · Maya</p>
-    <div class="title-row"><h1>Witch — action set</h1><span class="badge">In progress</span></div>
+    <div class="title-row"><h1>Ystra action set</h1><span class="badge">In progress</span></div>
     <p class="intro">A gameplay action set, built as a loopable set rather than a single shot.</p>
   </div>
 
-  <!-- When the video is on YouTube, swap this tile for:
-       <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID?rel=0&modestbranding=1"
-               title="Witch — action set" allow="fullscreen; picture-in-picture"
-               allowfullscreen loading="lazy"></iframe> -->
-  <div class="frame grid-bg"><span class="tile-label">Video coming soon</span></div>
+  <!-- ============ ACTIONS — one <li> per animation in the set ============
+       When a clip is ready, replace its "Video coming soon" tile with a
+       <div class="frame"><video ...></video></div> like the idle wait one. -->
+  <ul class="studies actions">
 
-  <dl class="facts">
-    <dt>Software</dt><dd>Maya</dd>
-    <dt>Status</dt><dd>In progress</dd>
-  </dl>
+    <li class="study wide">
+      <div class="frame">
+        <video class="auto-clip" autoplay muted loop playsinline preload="auto"
+               aria-label="Idle wait animation: one of the magic arms on Ystra's hat waves at her and she waves back, silent looping clip"
+               poster="images/ystra-idle-wait-poster.jpg">
+          <source src="videos/ystra-idle-wait-web.mp4" type="video/mp4">
+        </video>
+      </div>
+      <h2>Idle wait animation</h2>
+      <dl class="facts">
+        <dt>Made with</dt><dd>Maya</dd>
+        <dt>Model and rig</dt><dd>Christoph Schoch</dd>
+        <dt>Character design</dt><dd>Alexis Pflaum</dd>
+      </dl>
+    </li>
+
+    <li class="study">
+      <div class="frame grid-bg"><span class="tile-label">Video coming soon</span></div>
+      <h2>Walk cycle</h2>
+    </li>
+
+    <li class="study">
+      <div class="frame grid-bg"><span class="tile-label">Video coming soon</span></div>
+      <h2>Run cycle</h2>
+    </li>
+
+    <li class="study">
+      <div class="frame grid-bg"><span class="tile-label">Video coming soon</span></div>
+      <h2>Attack animation</h2>
+    </li>
+
+  </ul>
 
   <p class="back"><a class="text-link" href="index.html#work">&larr; All shots</a></p>
 
